@@ -1,3 +1,4 @@
+// cat mug entry v2
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { deflateSync } from 'node:zlib';
